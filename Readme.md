@@ -33,6 +33,7 @@ A full-stack HR Management System built with **React**, **Django REST Framework*
 
 ## 📁 Project Structure
 
+```
 ├── 📁 backend
 │   ├── 📁 backend
 │   │   ├── 🐍 __init__.py
@@ -101,3 +102,4 @@ A full-stack HR Management System built with **React**, **Django REST Framework*
 │   └── 📄 vite.config.js
 ├── ⚙️ .gitignore
 └── 📝 Readme.md
+```
